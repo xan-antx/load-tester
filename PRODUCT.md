@@ -118,7 +118,7 @@ untested cases never looks all-green.**
 ## Brand Commitments
 
 - **Name:** Elevate Load Tester.
-- **Team:** Team Elevate (Contributor D, Anant Agrawal, Contributor E).
+- **Built by:** Anant Agrawal (solo).
 - **Course context:** UCS503 Software Engineering Project, 2026–27 ODD
   semester, TIET Patiala. The TIET logo appears in `assets/tiet-logo.svg` and
   is used in the documentation.

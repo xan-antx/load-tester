@@ -5,7 +5,7 @@
 
 # Elevate Load Tester
 
-**Team Elevate** — Anant Agrawal, Contributor E, Contributor D
+Designed and built solo by Anant Agrawal.
 
 Elevate Load Tester is a web application for load-testing HTTP targets. It
 analyzes a URL, classifies it as an **API** or a **website**, generates

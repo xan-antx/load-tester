@@ -10,7 +10,7 @@ edge-case payloads or crawls sitemap paths, runs an asynchronous Locust-based
 load test, judges the result against your service-level objectives (SLOs),
 and can find the maximum load a target sustains.
 
-**Project: Elevate**
+Designed and built solo by Anant Agrawal.
 
 ## Features
 
@@ -107,7 +107,6 @@ Exit codes: `0` = SLO passed, `1` = SLO failed, `2` = error.
 | `code/` | Application source — Flask backend, React/Vite frontend, CLI, k8s manifests. See [code/README.md](code/README.md) for setup. |
 | `.github/workflows/` | CI pipeline and docs deployment. |
 | `docs/` | Project documentation (built with mkdocs, published via GitHub Actions). |
-| `journals/` | Per-member project journals, one folder per team member. |
 | `project-report-prototype-stage/` | LaTeX project report (prototype stage). |
 | `assets/` | Shared assets (logos etc.). |
 | `docker-compose.yml` | One-command local stack: app, API and mock target. |
